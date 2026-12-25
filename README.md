@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good evening, I'm Tyree-England49 🔧
 
-<!--
-**Tyree-England49/Tyree-England49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer who big on writing
 
-Here are some ideas to get you started:
+Good evening, I'm a machine learning engineer. Playing with databases. Enjoys jazz. Russian & Hindi speaker. 🧪 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Curious about:** Linux, performance and type systems
+
+**Daily drivers:** Python & SQL, Python & pandas, Python, Go & Rust, Dart, TypeScript & Node.js
+
+**Languages:** Russian & Portuguese speaker
+
+Always happy to talk shop.
